@@ -2,6 +2,9 @@
 
 ## Transforming Static Websites into Intelligent, Personalized Digital Experiences
 
+<img width="1917" height="1088" alt="image" src="https://github.com/user-attachments/assets/cd363b54-7387-47c1-92bb-e3c536791c1a" />
+
+
 ## Problem Statement
 
 Most websites provide identical experiences to all visitors, ignoring individual intent, behavior, preferences, and engagement patterns. This one-size-fits-all approach often leads to lower engagement, poor customer experiences, and missed conversion opportunities.
